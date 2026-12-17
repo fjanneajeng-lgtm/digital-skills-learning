@@ -1,0 +1,29 @@
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.packages
+
+# Local configuration
+.env
+.env.*
+!.env.example
+local.properties
+
+# Private credentials
+*serviceAccount*.json
+*service-account*.json
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# IDE files
+.idea/
+.vscode/

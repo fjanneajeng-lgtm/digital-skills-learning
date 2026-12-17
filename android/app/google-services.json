@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298015344151",
+    "project_id": "digital-skills-learning-6ej1gv",
+    "storage_bucket": "digital-skills-learning-6ej1gv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298015344151:android:901efe2ccccf3d734abe52",
+        "android_client_info": {
+          "package_name": "com.mycompany.digitalskillslearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABiiPu4phPl8QQw02ZC04YgRzaDes1qII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
